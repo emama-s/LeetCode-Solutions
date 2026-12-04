@@ -66,4 +66,20 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/emama-s/https-github.com-emama-s-LeetCode-Solutions/tree/master/0125-valid-palindrome) |
+## Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/emama-s/https-github.com-emama-s-LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/emama-s/https-github.com-emama-s-LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/emama-s/https-github.com-emama-s-LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/emama-s/https-github.com-emama-s-LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
